@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title> <link rel="stylesheet" href="index.css">
+</head>
+<body> 
+
+<div class="form">
+    <input type="text"  placeholder="insira seu nome"  id="nome">
+    <button onclick="salvar()" class="btn">salavar</button>
+</div>
+
+<div class="lss">
+<h3>dados da lista</h3>
+<br>
+<div class="ls" ondblclick="cor(this)" >
+   <div class="ctn1"  ondblclick="Riscar(this)">
+   <div class="caxa" onclick="marcar(this)">
+   </div> 
+    <li>estudar javascript</li>
+   </div> 
+    <div class="ctn2" style="display: none;" style="align-items: center;" style="text-decoration: none;" ondblclick="mostrarbtn(this)">
+   <button class="btn2" onclick="eliminar(this)">eliminar</button>
+    </div>
+    </div>
+ 
+</div>
+
+<script src="js/index.js">
+
+    </script>
+</body>
+</html>
